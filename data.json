@@ -1,9 +1,24 @@
 {
-  "generated": "2026-12-23",
-  "pick": null,
-  "no_pick_reason": "Market regime is 'bear' (SPY below its trend). No new buys until the market is back in an uptrend.",
+  "generated": "2026-12-24",
+  "pick": {
+    "ref_price": 683.52,
+    "zone_low": 680.69,
+    "zone_high": 686.35,
+    "stop": 660.88,
+    "target": 728.8,
+    "ticker": "MA",
+    "signal_type": "MACD_CROSS",
+    "strength": 5,
+    "sector": "Financials",
+    "rsi": 58.5,
+    "vol_ratio": 1.1,
+    "ret_3m": 20.5,
+    "regime": "bull",
+    "issue_date": "2026-12-24"
+  },
+  "no_pick_reason": "",
   "stats": {
-    "picks_total": 28,
+    "picks_total": 29,
     "closed": 21,
     "open": 0,
     "voided": 7,
